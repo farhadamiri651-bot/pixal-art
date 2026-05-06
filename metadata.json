@@ -1,0 +1,12 @@
+{
+  "name": "PixelOS",
+  "description": "A feature-rich mini-phone OS with apps, games, a social feed, and theme marketplace.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "social",
+    "gaming",
+    "utilities"
+  ]
+}
